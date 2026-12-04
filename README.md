@@ -1,4 +1,3 @@
-
 # Hello, I'm Anna! ✨
 
 *Exploring the intersection of software, people, and research.*
@@ -26,9 +25,9 @@ My research investigates how gender and cultural factors influence the onboardin
 
 ### International Research Experience
 
-**Norwegian University of Science and Technology (NTNU)**
+🇳🇴 **Norwegian University of Science and Technology (NTNU)**
 
-Trondheim, Norway | January – June 2027 (Upcoming)
+Trondheim, Norway | January – May 2027 (Upcoming)
 
 International research exchange as part of my master's research.
 
@@ -36,51 +35,34 @@ International research exchange as part of my master's research.
 
 ## Tech Stack
 
-#### Programming Languages
+###### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-EDEDED?style=flat-square)
-![Python](https://img.shields.io/badge/Python-EDEDED?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-EDEDED?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-EDEDED?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-EDEDED?style=flat-square)
+![Java](./assets/badges/java.svg) &nbsp; ![Python](./assets/badges/python.svg) &nbsp; ![PHP](./assets/badges/php.svg) &nbsp; ![JavaScript](./assets/badges/javascript.svg) &nbsp; ![SQL](./assets/badges/sql.svg)
 
-#### Development & Frameworks
+###### Web Development & Frameworks
 
-![HTML5](https://img.shields.io/badge/HTML5-EDEDED?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-EDEDED?style=flat-square)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-EDEDED?style=flat-square)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-EDEDED?style=flat-square)
-![JavaFX](https://img.shields.io/badge/JavaFX-EDEDED?style=flat-square)
+![HTML5](./assets/badges/html5.svg) &nbsp; ![CSS3](./assets/badges/css3.svg) &nbsp; ![Bootstrap](./assets/badges/bootstrap.svg) &nbsp; ![Spring Boot](./assets/badges/spring-boot.svg) &nbsp; ![JavaFX](./assets/badges/javafx.svg)
 
-#### Databases
+###### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-EDEDED?style=flat-square)
+![MySQL](./assets/badges/mysql.svg)
 
-#### Tools & Platforms
+###### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-EDEDED?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-EDEDED?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-EDEDED?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-EDEDED?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-EDEDED?style=flat-square)
-![Figma](https://img.shields.io/badge/Figma-EDEDED?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-EDEDED?style=flat-square)
+![Git](./assets/badges/git.svg) &nbsp; ![GitHub](./assets/badges/github.svg) &nbsp; ![Docker](./assets/badges/docker.svg) &nbsp; ![Linux](./assets/badges/linux.svg) &nbsp; ![Azure](./assets/badges/azure.svg) &nbsp; ![Figma](./assets/badges/figma.svg) &nbsp; ![Maven](./assets/badges/maven.svg)
 
-#### Testing & Quality Assurance
+###### Testing & Quality Assurance
 
-![Pytest](https://img.shields.io/badge/Pytest-EDEDED?style=flat-square)
-![Robot Framework](https://img.shields.io/badge/Robot%20Framework-EDEDED?style=flat-square)
+![Pytest](./assets/badges/pytest.svg) &nbsp; ![Robot Framework](./assets/badges/robot-framework.svg)
 
 ---
 
 ## Let's connect!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-E9C4D2?style=flat-square&logo=linkedin&logoColor=29272D)](https://www.linkedin.com/in/anna-quézia-dos-santos-6b0739298/)
-[![Email](https://img.shields.io/badge/Email-E9C4D2?style=flat-square&logo=gmail&logoColor=29272D)](mailto:annaquezia.dossantos@gmail.com)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/anna-qu%C3%A9zia-dos-santos-6b0739298/) &nbsp; [![Email](./assets/badges/email.svg)](mailto:annaquezia.dossantos@gmail.com)
 
 ---
 
 <p align="center">
   <i>Always curious, always learning, always building.</i>
 </p>
-
