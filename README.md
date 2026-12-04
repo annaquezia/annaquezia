@@ -28,7 +28,7 @@ My research investigates how gender and cultural factors influence the onboardin
 
 🇳🇴 **Norwegian University of Science and Technology (NTNU)**
 
-Trondheim, Norway | January – May 2027 (Upcoming)
+Trondheim, Norway | January – June 2027 (Upcoming)
 
 International research exchange as part of my master's research.
 
