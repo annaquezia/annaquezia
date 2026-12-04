@@ -26,7 +26,7 @@ My research investigates how gender and cultural factors influence the onboardin
 
 ### International Research Experience
 
-🇳🇴 **Norwegian University of Science and Technology (NTNU)**
+**Norwegian University of Science and Technology (NTNU)**
 
 Trondheim, Norway | January – June 2027 (Upcoming)
 
@@ -36,43 +36,51 @@ International research exchange as part of my master's research.
 
 ## Tech Stack
 
-### Programming Languages
+#### Programming Languages
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40" title="Java" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40" title="PHP" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" title="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40" height="40" title="SQL" />
+![Java](https://img.shields.io/badge/Java-EDEDED?style=flat-square)
+![Python](https://img.shields.io/badge/Python-EDEDED?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-EDEDED?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-EDEDED?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-EDEDED?style=flat-square)
 
-### Web Development & Frameworks
+#### Development & Frameworks
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" title="HTML5" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" title="CSS3" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="40" height="40" title="Bootstrap" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" height="40" title="Spring Boot" />
+![HTML5](https://img.shields.io/badge/HTML5-EDEDED?style=flat-square)
+![CSS3](https://img.shields.io/badge/CSS3-EDEDED?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-EDEDED?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-EDEDED?style=flat-square)
+![JavaFX](https://img.shields.io/badge/JavaFX-EDEDED?style=flat-square)
 
-JavaFX
+#### Databases
 
-### Databases
+![MySQL](https://img.shields.io/badge/MySQL-EDEDED?style=flat-square)
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" title="MySQL" />
+#### Tools & Platforms
 
-### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-EDEDED?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-EDEDED?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-EDEDED?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-EDEDED?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-EDEDED?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-EDEDED?style=flat-square)
+![Maven](https://img.shields.io/badge/Maven-EDEDED?style=flat-square)
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" title="Git" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40" title="GitHub" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" title="Docker" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" title="Linux" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="40" height="40" title="Azure" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" height="40" title="Figma" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" width="40" height="40" title="Maven" />
+#### Testing & Quality Assurance
 
-### Testing & Quality Assurance
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="40" height="40" title="Pytest" />
-
-Robot Framework
+![Pytest](https://img.shields.io/badge/Pytest-EDEDED?style=flat-square)
+![Robot Framework](https://img.shields.io/badge/Robot%20Framework-EDEDED?style=flat-square)
 
 ---
 
 ## Let's connect!
 
-<a href="https://www.linkedin.com/in/anna-quézia-dos-santos-6b0739298/">
-  <img src="https://img.shields.io/badge/LinkedIn-E9C4D2?style=for-the-badge&logo=linkedin&logoColor=29272D" />
-</a>
-<a href="mailto:annaquezia.dossantos@gmail.com">
-  <img src="https://img.shields.io/badge/Email-E9C4D2?style=for-the-badge&logo=gmail&logoColor=29272D" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E9C4D2?style=flat-square&logo=linkedin&logoColor=29272D)](https://www.linkedin.com/in/anna-quézia-dos-santos-6b0739298/)
+[![Email](https://img.shields.io/badge/Email-E9C4D2?style=flat-square&logo=gmail&logoColor=29272D)](mailto:annaquezia.dossantos@gmail.com)
 
 ---
 
 <p align="center">
   <i>Always curious, always learning, always building.</i>
 </p>
+
